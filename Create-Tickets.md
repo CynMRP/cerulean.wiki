@@ -8,6 +8,8 @@ As mentioned, you would need the **Manage Server** permission to create modules 
 > **Module Title** is the title shown in your embedded message. This can later be edited.
 When the module is created, a message will appear with a **ID** in the footer message. This is the module id of your server which will be used later to add types, edit the module and change different settings.
 
+> **Module Message** is the message shown in the middle part of the embedded message where users want to open a ticket.
+
 ***
 
 **Create Ticket Type**
