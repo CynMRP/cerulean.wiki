@@ -2,6 +2,7 @@
 
 As mentioned, you would need the **Manage Server** permission to create modules and types.
 
+> gdf
 
 **Create Module**
 * Create a new module with the command **/createmodule** which will display a input modal where you would need to fill in general information.
